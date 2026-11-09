@@ -4,11 +4,14 @@ re-psn is a small server that answers the matchmaking rooms and leaderboards tha
 and helps players behind routers find each other. You run it yourself, for a LAN, a VPN or a group of friends. It is a fork of
 [psnr](https://github.com/undecuple/re-psn#about-this-fork) by sp00nz.
 
+> **Bring your own game.** re-psn has no game code, assets, keys, firmware or BIOS, and you need none from it. Play only games you own.
+
 **Status:** pre-release software. The newest release is on the [releases page](https://github.com/undecuple/re-psn/releases). It has been tested with test
 clients and a C client, not with a shipped game, and it is not affiliated with Sony. See the [README](https://github.com/undecuple/re-psn#readme) for the details.
 
 ## Start here
 
+- The [README](https://github.com/undecuple/re-psn#quick-start-host-a-server) has a quick start for hosting a server.
 - [[Join a server]]: you want to play on someone else's server.
 - [[Host a server]]: you want to run one.
 - [[Troubleshooting]]: players cannot see each other or cannot connect.
